@@ -109,5 +109,7 @@ public class bai_tap_buoi_3 {
         System.out.println("Tổng giò làm: " + tongGioLam);
         System.out.println("Trung bình: " + (tongGioLam / 7));
         System.out.println("Số ngày làm việc lớn hơn hoặc bằng 8h là: " + soNgayLonHonBang8);
+
+        //Đây là dòng code mới - git test
     }
 }
